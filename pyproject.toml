@@ -1,0 +1,15 @@
+[project]
+name = "time-aware-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Jarrett Meyer", email = "jarrettmeyer@gmail.com" }]
+requires-python = ">=3.13"
+dependencies = ["mcp>=1.28.1"]
+
+[project.scripts]
+time-aware-mcp = "time_aware_mcp.mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.11.25,<0.12.0"]
+build-backend = "uv_build"
